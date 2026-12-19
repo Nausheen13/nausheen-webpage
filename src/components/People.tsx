@@ -9,11 +9,12 @@ const People = () => {
       status: "current" as const
     },
     {
-      name: "This could be you!",
+      name: "Eerik Cockin",
       role: "PhD Student",
-      affiliation: "University of Manchester",
-      project: "TBC",
-      status: "hiring" as const
+      affiliation: "University of Nottingham",
+      project: "Generative and Hybrid AI for Pharmaceutical Reactor Design",
+      image: "eerik.jpg",
+      status: "current" as const
     },
     {
       name: "This could be you!",
