@@ -5,14 +5,18 @@ const People = () => {
       role: "PhD Student",
       affiliation: "MPhil University of Cambridge",
       project: "Deep Learning for crystallisation reactors",
+      startDate: "2025",
+      coSupervisors: "Prof Omar Matar",
       image: "julius.jpeg",
       status: "current" as const
     },
     {
       name: "Eerik Cockin",
       role: "PhD Student",
-      affiliation: "University of Nottingham",
+      affiliation: "MEng University of Nottingham",
       project: "Generative and Hybrid AI for Pharmaceutical Reactor Design",
+      startDate: "2026",
+      coSupervisors: "Dr Dongda Zhang & Dr Omar Rivasplata",
       image: "eerik.jpg",
       status: "current" as const
     },
@@ -158,9 +162,16 @@ const People = () => {
                       </div>
                       <div className="flex-1 flex flex-col justify-center gap-0.5">
                         <h4 className="text-sm font-semibold text-primary leading-tight">{member.name}</h4>
-                        <p className="text-xs font-medium text-accent leading-tight">{member.role}</p>
+                        <p className="text-xs font-medium text-accent leading-tight">
+                          {member.role}{member.startDate ? ` (${member.startDate})` : ''}
+                        </p>
                         <p className="text-xs text-muted-foreground leading-tight">{member.affiliation}</p>
                         <p className="text-xs text-foreground leading-tight">{member.project}</p>
+                        {member.coSupervisors && (
+                          <p className="text-xs text-muted-foreground leading-tight">
+                            Co-supervised with {member.coSupervisors}
+                          </p>
+                        )}
                       </div>
                     </div>
                   </div>
