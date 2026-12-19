@@ -65,19 +65,45 @@ const JoinUs = () => {
               <h3 className="text-base font-semibold text-primary mb-2">
                 Current Open Positions
               </h3>
-              <div className="bg-card border border-border rounded-lg p-2 lg:p-3">
-                <p className="text-base text-foreground leading-tight">
-                  We are looking for a PhD student to join our group starting in{' '}
-                  <strong>September 2026</strong>. The position will be formally opened{' '}
-                  <strong>soon</strong>. If you are interested, please feel free to reach out at{' '}
-                  <a
-                    href="mailto:nausheen.basha@manchester.ac.uk"
-                    className="underline font-semibold hover:text-accent"
-                  >
-                    nausheen.basha@manchester.ac.uk
-                  </a>
-                  .
-                </p>
+              <div className="grid gap-2 md:grid-cols-2">
+                <a
+                  href="https://lnkd.in/eNDuk-eV"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="bg-accent/10 border-accent border-2 rounded-lg p-2 lg:p-3 hover:bg-accent/20 transition-colors"
+                >
+                  <h4 className="text-base font-semibold text-primary leading-tight mb-1">
+                    Fully Funded PhD: Lipid Nanoparticle Reactor Design
+                  </h4>
+                  <p className="text-sm text-muted-foreground leading-tight mb-1">
+                    Co-supervised with Dr Omar Rivasplata
+                  </p>
+                  <p className="text-sm text-muted-foreground leading-tight mb-1">
+                    🏠 Home applicants
+                  </p>
+                  <p className="text-sm font-medium text-primary leading-tight">
+                    ⏳ Deadline: 4 December 2026
+                  </p>
+                </a>
+                <a
+                  href="https://lnkd.in/ebtRX2_k"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="bg-accent/10 border-accent border-2 rounded-lg p-2 lg:p-3 hover:bg-accent/20 transition-colors"
+                >
+                  <h4 className="text-base font-semibold text-primary leading-tight mb-1">
+                    Fully Funded PhD: AI Agents for Designing Vaccine Reactors
+                  </h4>
+                  <p className="text-sm text-muted-foreground leading-tight mb-1">
+                    Co-supervised with Prof Jayne Lawrence MBE
+                  </p>
+                  <p className="text-sm text-muted-foreground leading-tight mb-1">
+                    🌍 Home & International applicants
+                  </p>
+                  <p className="text-sm font-medium text-primary leading-tight">
+                    📢 Round 2 open | Deadline: 15 January 2027
+                  </p>
+                </a>
               </div>
             </div>
 
