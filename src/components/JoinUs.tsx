@@ -1,12 +1,6 @@
 const JoinUs = () => {
   const phdScholarships = [
     {
-      title: "Fully Funded PhD (Home Students)",
-      description: "Hybrid ML-Physics Optimisation Framework for Pharmaceutical Reactors",
-      href: "/nausheen-webpage/phd-opportunity.pdf",
-      highlight: true
-    },
-    {
       title: "President's Doctoral Scholarship",
       description: "University of Manchester doctoral scholarship opportunity.",
       href: "https://www.se.manchester.ac.uk/study/postgraduate-research/fees-and-funding/search-for-funding/presidents-doctoral-scholarship/"
@@ -104,6 +98,19 @@ const JoinUs = () => {
                     📢 Round 2 open | Deadline: 15 January 2027
                   </p>
                 </a>
+                <a
+                  href="/nausheen-webpage/phd-opportunity.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="bg-accent/10 border-accent border-2 rounded-lg p-2 lg:p-3 hover:bg-accent/20 transition-colors"
+                >
+                  <h4 className="text-base font-semibold text-primary leading-tight mb-1">
+                    Fully Funded PhD: Hybrid ML-Physics Optimisation Framework for Pharmaceutical Reactors
+                  </h4>
+                  <p className="text-sm text-muted-foreground leading-tight mb-1">
+                    🏠 Home applicants
+                  </p>
+                </a>
               </div>
             </div>
 
@@ -127,7 +134,7 @@ const JoinUs = () => {
             {/* PhD Scholarships */}
             <div className="mb-2">
               <h3 className="text-base font-semibold text-primary mb-2">
-                PhD Scholarships (2026 Entry)
+                Other PhD Scholarships
               </h3>
               <div className="grid gap-2 md:grid-cols-2 lg:grid-cols-4">
                 {phdScholarships.map((scheme, index) => (
