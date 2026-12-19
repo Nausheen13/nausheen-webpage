@@ -1,13 +1,14 @@
-import { ExternalLink, FileText, Github, Linkedin, User } from 'lucide-react';
+import { ExternalLink, FileText, Github, Linkedin, Mail, User } from 'lucide-react';
 import { Link } from "react-router-dom";
 
 const Hero = () => {
   const quickLinks = [
+    { name: 'Email', href: 'mailto:nausheen.basha@manchester.ac.uk', icon: Mail },
     /*{ name: 'CV', href: '#', icon: FileText },*/
-    { name: 'Google Scholar', href: '#', icon: ExternalLink },
+    { name: 'Google Scholar', href: 'https://scholar.google.com/citations?user=fFbAfN0AAAAJ&hl=en', icon: ExternalLink },
     /*{ name: 'ORCID', href: 'https://orcid.org/0009-0001-9011-3345', icon: User },*/
-    { name: 'GitHub', href: '#', icon: Github },
-    { name: 'LinkedIn', href: '#', icon: Linkedin },
+    { name: 'GitHub', href: 'https://github.com/Computational-Design-Intelligence', icon: Github },
+    { name: 'LinkedIn', href: 'https://www.linkedin.com/in/nausheenbasha', icon: Linkedin },
   ];
 
   return (
@@ -49,15 +50,7 @@ const Hero = () => {
                   className="text-accent hover:underline"
                 >
                   Imperial College London
-                </a>, working with{' '}
-                <a
-                  href="https://profiles.imperial.ac.uk/o.matar"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-accent hover:underline"
-                >
-                  Prof. Omar K. Matar
-                </a>.
+                </a>, working with Prof. Omar K. Matar.
               </p>
             </div>
 

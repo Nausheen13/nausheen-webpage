@@ -7,7 +7,7 @@ const Header = () => {
 
   const navigation = [
     { name: 'Research', href: '/research' },
-    { name: 'Key Publications', href: '/publications' },
+    /*{ name: 'Key Publications', href: '/publications' },*/
     { name: 'People', href: '/people' },
     { name: 'Join Us', href: '/join-us' },
     /*{ name: 'Talks', href: '/talks' },*/
