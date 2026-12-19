@@ -1,28 +1,60 @@
 const Research = () => {
   const researchProjects = [
     {
-      title: "Deep Learning for Physical Systems",
+      title: "Geometry-Aware Scientific Machine Learning",
       description: [
-        "High-fidelity simulations of complex flows, multiphase systems, and transport phenomena are often too computationally expensive for rapid analysis, design, and decision-making. At the same time, many machine learning models struggle to generalise across changing geometries and physical regimes.",
-        "We develop scientific machine learning methods that learn directly from simulation and experimental data while respecting the underlying physics of the system. Our work focuses on geometry-aware learning, surrogate modelling, and reduced-order representations that make complex physical systems faster to predict and easier to explore."
+        "Predicting complex physical phenomena across different geometries remains a fundamental challenge in computational engineering. Conventional numerical simulations are computationally expensive, while existing machine learning models often struggle to generalise beyond the geometries and physical regimes encountered during training.",
+        "We develop scientific machine learning methods that capture high-dimensional relationships between geometry and physical behaviour. Our research focuses on geometry-aware learning, probabilistic surrogate modelling, transferable physical representations and uncertainty quantification, enabling reliable predictions across unexplored design spaces."
       ],
-      image: "GNN.png"
+      image: "GNN.png",
+      publications: [
+        {
+          authors: "J.H. Ramlau, F. Hastedt, T. Birdal, E.A. del Rio Chanona, N. Basha, O.K. Matar",
+          title: "Learning Interface Breakup: A Geometry-Conditioned Latent Surrogate for Spray Formation",
+          venue: "ICML AI4Science Workshop, 2026",
+          href: "https://arxiv.org/abs/2606.16587"
+        }
+      ]
     },
     {
-      title: "AI-Driven Optimisation and Design Discovery",
+      title: "Design Space Exploration and Optimisation",
       description: [
-        "Engineering design spaces are often high-dimensional, expensive to evaluate, and difficult to search efficiently. Traditional optimisation approaches may require hundreds of simulations or experiments, making them too slow for practical design discovery.",
-        "We build AI-driven optimisation frameworks that identify promising designs and operating conditions using far fewer evaluations. Our work includes Bayesian optimisation, multi-fidelity strategies, and methods for discrete and hybrid design spaces, enabling faster and more scalable discovery of high-performing engineering solutions."
+        "Engineering design spaces are often high-dimensional, nonlinear and expensive to evaluate, with complex relationships between geometry, operating conditions and performance. Efficiently identifying promising designs while balancing computational cost and predictive accuracy remains a significant challenge.",
+        "We develop data-driven optimisation strategies that learn design\u2013performance relationships and intelligently guide the selection of simulations and experiments. Our research encompasses Bayesian optimisation, multi-fidelity modelling, active learning and optimisation across continuous, discrete and hybrid design spaces."
       ],
-      image: "optimisation.png"
+      image: "optimisation.png",
+      publications: [
+        {
+          authors: "T. Savage, N. Basha, J. McDonough, J. Krassowski, O.K. Matar, E.A. del Rio Chanona",
+          title: "Machine Learning-Assisted Discovery of Flow Reactor Designs",
+          venue: "Nature Chemical Engineering, 1, 522\u2013531, 2024",
+          href: "https://doi.org/10.1038/s44286-024-00099-1"
+        },
+        {
+          authors: "N. Basha, T. Savage, J. McDonough, E.A. del Rio Chanona, O.K. Matar",
+          title: "Discovery of Mixing Characteristics for Enhancing Coiled Reactor Performance through a Bayesian Optimisation-CFD Approach",
+          venue: "Chemical Engineering Journal, 473, 145217, 2023",
+          href: "https://doi.org/10.1016/j.cej.2023.145217"
+        }
+      ]
     },
     {
-      title: "Advanced Reactor and Process Engineering",
+      title: "Generative and Inverse Design",
       description: [
-        "Many important systems in chemical engineering, including reactors, sprays, crystallisation platforms, and emerging energy and pharmaceutical technologies are difficult to design because performance depends on strong interactions between geometry, flow, transport, and operating conditions.",
-        "We combine CFD, machine learning, and optimisation to better understand and accelerate the design of these systems. By linking fundamental modelling with application-driven engineering problems, we aim to develop more efficient, scalable, and sustainable process technologies."
+        "Conventional engineering design relies heavily on predefined geometric parameterisations, which can restrict the discovery of fundamentally different and potentially superior designs. Expanding the accessible design space while ensuring physical and computational feasibility presents a significant challenge.",
+        "We develop generative and inverse design methods that learn meaningful geometric representations and enable the discovery of novel engineering configurations. Our research integrates geometric learning, generative modelling and physics-based guidance to create designs that satisfy desired performance, manufacturability and simulation requirements."
       ],
-      image: "reactor.jpg"
+      image: "reactor.jpg",
+      publications: []
+    },
+    {
+      title: "Multiscale and Multiphysics Modelling",
+      description: [
+        "Engineering systems frequently involve coupled physical and chemical phenomena spanning multiple spatial and temporal scales \u2014 from nanoscale material formation to reactor-scale fluid dynamics. Capturing these interactions computationally, and connecting them to macroscopic design and operating decisions, remains a fundamental modelling challenge.",
+        "We develop multiscale and multiphysics computational frameworks that couple fluid dynamics with physicochemical models describing species transport, phase behaviour, particle nucleation, growth and assembly. Our current applications include lipid nanoparticle nanoprecipitation for mRNA therapeutics, crystallisation processes for small-molecule pharmaceuticals, patient-specific gastrointestinal dissolution modelling, and reactive mixing in impinging jet and coiled reactor geometries."
+      ],
+      image: "",
+      publications: []
     }
   ];
 
@@ -44,28 +76,30 @@ const Research = () => {
               {researchProjects.map((project, index) => (
                 <div key={index} className="bg-card rounded-lg border border-border p-2 lg:p-3">
                   <div className="lg:grid lg:grid-cols-12 lg:gap-12 items-start">
-                    <div className="lg:col-span-4 mb-8 lg:mb-0">
-                      <div className="h-48 bg-muted rounded-lg flex items-center justify-center overflow-hidden">
-                        <img
-                          src={project.image}
-                          alt={project.title}
-                          className="w-full h-full object-cover"
-                          onError={(e) => {
-                            e.currentTarget.style.display = 'none';
-                            (e.currentTarget.nextElementSibling as HTMLElement).style.display = 'flex';
-                          }}
-                        />
-                        <div className="hidden w-full h-full items-center justify-center">
-                          <p className="text-muted-foreground text-center px-4">
-                            Research Figure
-                            <br />
-                            <span className="text-sm">(To be added)</span>
-                          </p>
+                    {project.image && (
+                      <div className="lg:col-span-4 mb-8 lg:mb-0">
+                        <div className="h-48 bg-muted rounded-lg flex items-center justify-center overflow-hidden">
+                          <img
+                            src={project.image}
+                            alt={project.title}
+                            className="w-full h-full object-cover"
+                            onError={(e) => {
+                              e.currentTarget.style.display = 'none';
+                              (e.currentTarget.nextElementSibling as HTMLElement).style.display = 'flex';
+                            }}
+                          />
+                          <div className="hidden w-full h-full items-center justify-center">
+                            <p className="text-muted-foreground text-center px-4">
+                              Research Figure
+                              <br />
+                              <span className="text-sm">(To be added)</span>
+                            </p>
+                          </div>
                         </div>
                       </div>
-                    </div>
+                    )}
 
-                    <div className="lg:col-span-8">
+                    <div className={project.image ? "lg:col-span-8" : "lg:col-span-12"}>
                       <h3 className="text-base font-semibold text-primary mb-4 leading-tight">
                         {project.title}
                       </h3>
@@ -76,6 +110,26 @@ const Research = () => {
                           </p>
                         ))}
                       </div>
+                      {project.publications.length > 0 && (
+                        <div className="mt-2">
+                          <p className="text-sm font-semibold text-primary mb-1">Selected publications:</p>
+                          <ul className="space-y-1">
+                            {project.publications.map((pub, pIndex) => (
+                              <li key={pIndex} className="text-sm text-muted-foreground leading-tight">
+                                {pub.authors}. <em>{pub.title}</em>. {pub.venue}.{' '}
+                                <a
+                                  href={pub.href}
+                                  target="_blank"
+                                  rel="noopener noreferrer"
+                                  className="underline hover:text-accent"
+                                >
+                                  [Link]
+                                </a>
+                              </li>
+                            ))}
+                          </ul>
+                        </div>
+                      )}
                     </div>
                   </div>
                 </div>
