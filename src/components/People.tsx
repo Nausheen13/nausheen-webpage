@@ -23,7 +23,7 @@ const People = () => {
     {
       name: "Samantha Adejetey",
       role: "PhD Student",
-      affiliation: "",
+      affiliation: "MEng Imperial College London",
       project: "Deep Learning Models for Dissolution Dynamics of Amorphous Formulations in Patient-Specific Gastrointestinal Geometry",
       startDate: "2026",
       coSupervisors: "Prof Omar Matar",
