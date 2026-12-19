@@ -53,7 +53,7 @@ const Research = () => {
         "Engineering systems frequently involve coupled physical and chemical phenomena spanning multiple spatial and temporal scales \u2014 from nanoscale material formation to reactor-scale fluid dynamics. Capturing these interactions computationally, and connecting them to macroscopic design and operating decisions, remains a fundamental modelling challenge.",
         "We develop multiscale and multiphysics computational frameworks that couple fluid dynamics with physicochemical models describing species transport, phase behaviour, particle nucleation, growth and assembly. Our current applications include lipid nanoparticle nanoprecipitation for mRNA therapeutics, crystallisation processes for small-molecule pharmaceuticals, patient-specific gastrointestinal dissolution modelling, and reactive mixing in impinging jet and coiled reactor geometries."
       ],
-      image: "",
+      image: "placeholder",
       publications: []
     }
   ];
