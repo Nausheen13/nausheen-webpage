@@ -21,6 +21,16 @@ const People = () => {
       status: "current" as const
     },
     {
+      name: "Samantha Adejetey",
+      role: "PhD Student",
+      affiliation: "",
+      project: "Deep Learning Models for Dissolution Dynamics of Amorphous Formulations in Patient-Specific Gastrointestinal Geometry",
+      startDate: "2026",
+      coSupervisors: "Prof Omar Matar",
+      image: "samantha.jpg",
+      status: "current" as const
+    },
+    {
       name: "This could be you!",
       role: "Postdoctoral Researcher",
       affiliation: "",
