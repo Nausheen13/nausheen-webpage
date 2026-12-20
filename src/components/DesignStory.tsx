@@ -23,16 +23,16 @@ const DesignStory = () => {
               <div className="grid grid-cols-2 gap-2">
                 <div>
                   <img src="nature-1.jpg" alt="Nautilus shell" className="w-full h-auto" />
-                  <p className="text-[0.65rem] font-medium text-foreground/80 mt-0.5 leading-none">Nautilus shell <span className="font-normal text-muted-foreground">· Chris 73, 2004 · CC BY-SA 3.0</span></p>
+                  <p className="text-xs font-medium text-foreground/80 mt-0.5 leading-none">Nautilus shell <span className="font-normal text-muted-foreground">· Chris 73, 2004 · CC BY-SA 3.0</span></p>
                 </div>
                 <div>
                   <img src="nature-2.jpg" alt="Branching bronchial tree" className="w-full h-auto" />
-                  <p className="text-[0.65rem] font-medium text-foreground/80 mt-0.5 leading-none">Branching bronchial tree <span className="font-normal text-muted-foreground">· Tompsett, 1954 · CC BY-NC-SA 4.0</span></p>
+                  <p className="text-xs font-medium text-foreground/80 mt-0.5 leading-none">Branching bronchial tree <span className="font-normal text-muted-foreground">· Tompsett, 1954 · CC BY-NC-SA 4.0</span></p>
                 </div>
               </div>
               <div>
                 <img src="nature-3.jpg" alt="Lightweight avian bones" className="w-full h-auto" />
-                <p className="text-[0.65rem] font-medium text-foreground/80 mt-0.5 leading-none">Lightweight avian bones <span className="font-normal text-muted-foreground">· Burton, Benson &amp; Field, 2023 · CC BY 4.0</span></p>
+                <p className="text-xs font-medium text-foreground/80 mt-0.5 leading-none">Lightweight avian bones <span className="font-normal text-muted-foreground">· Burton, Benson &amp; Field, 2023 · CC BY 4.0</span></p>
               </div>
             </div>
             <div className="flex flex-col justify-center p-6 sm:p-8 lg:p-10">
@@ -63,16 +63,16 @@ const DesignStory = () => {
               <div className="grid grid-cols-2 gap-2">
                 <div>
                   <img src="craft-1.jpg" alt="Ewer vessel" className="w-full h-auto" />
-                  <p className="text-[0.65rem] font-medium text-foreground/80 mt-0.5 leading-none">The geometry of a vessel <span className="font-normal text-muted-foreground">· Ewer, 9th–10th c. · The Met</span></p>
+                  <p className="text-xs font-medium text-foreground/80 mt-0.5 leading-none">The geometry of a vessel <span className="font-normal text-muted-foreground">· Ewer, 9th–10th c. · The Met</span></p>
                 </div>
                 <div>
                   <img src="craft-2.jpg" alt="Animal-spouted pitcher" className="w-full h-auto" />
-                  <p className="text-[0.65rem] font-medium text-foreground/80 mt-0.5 leading-none">Shaping the outlet <span className="font-normal text-muted-foreground">· Pitcher, 9th–10th c. · The Met</span></p>
+                  <p className="text-xs font-medium text-foreground/80 mt-0.5 leading-none">Shaping the outlet <span className="font-normal text-muted-foreground">· Pitcher, 9th–10th c. · The Met</span></p>
                 </div>
               </div>
               <div>
                 <img src="craft-3.jpg" alt="Indian flute" className="w-full h-auto" />
-                <p className="text-[0.65rem] font-medium text-foreground/80 mt-0.5 leading-none">The geometry of sound <span className="font-normal text-muted-foreground">· Flute, India, 19th c. · The Met</span></p>
+                <p className="text-xs font-medium text-foreground/80 mt-0.5 leading-none">The geometry of sound <span className="font-normal text-muted-foreground">· Flute, India, 19th c. · The Met</span></p>
               </div>
             </div>
           </div>
@@ -83,21 +83,21 @@ const DesignStory = () => {
               <div className="grid grid-cols-2 gap-2">
                 <div>
                   <img src="science-1.jpg" alt="Chladni patterns" className="w-full h-auto" />
-                  <p className="text-[0.65rem] font-medium text-foreground/80 mt-0.5 leading-none">Geometry and resonance <span className="font-normal text-muted-foreground">· Chladni, 1787 · Public domain</span></p>
+                  <p className="text-xs font-medium text-foreground/80 mt-0.5 leading-none">Geometry and resonance <span className="font-normal text-muted-foreground">· Chladni, 1787 · Public domain</span></p>
                 </div>
                 <div>
                   <img src="science-2.jpg" alt="D'Arcy Thompson biological forms" className="w-full h-auto" />
-                  <p className="text-[0.65rem] font-medium text-foreground/80 mt-0.5 leading-none">Geometry and biological form <span className="font-normal text-muted-foreground">· Thompson, 1917 · Public domain</span></p>
+                  <p className="text-xs font-medium text-foreground/80 mt-0.5 leading-none">Geometry and biological form <span className="font-normal text-muted-foreground">· Thompson, 1917 · Public domain</span></p>
                 </div>
               </div>
               <div className="grid grid-cols-2 gap-2">
                 <div>
                   <img src="science-3.jpg" alt="Taylor vortices" className="w-full h-auto" />
-                  <p className="text-[0.65rem] font-medium text-foreground/80 mt-0.5 leading-none">Geometry and fluid motion <span className="font-normal text-muted-foreground">· Taylor, 1923 · CC BY-SA 4.0</span></p>
+                  <p className="text-xs font-medium text-foreground/80 mt-0.5 leading-none">Geometry and fluid motion <span className="font-normal text-muted-foreground">· Taylor, 1923 · CC BY-SA 4.0</span></p>
                 </div>
                 <div>
                   <img src="science-4.jpg" alt="Dean vortices simulation" className="w-full h-auto" />
-                  <p className="text-[0.65rem] font-medium text-foreground/80 mt-0.5 leading-none">Curvature-driven secondary flow <span className="font-normal text-muted-foreground">· Dean, 1927 · CC BY 4.0</span></p>
+                  <p className="text-xs font-medium text-foreground/80 mt-0.5 leading-none">Curvature-driven secondary flow <span className="font-normal text-muted-foreground">· Dean, 1927 · CC BY 4.0</span></p>
                 </div>
               </div>
             </div>
@@ -129,39 +129,11 @@ const DesignStory = () => {
               </p>
             </div>
             <div className="bg-muted/30 flex items-center justify-center p-2 order-1 lg:order-2">
-              <svg className="w-full max-w-[340px]" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
-                {/* Complex coiled reactor */}
-                <g transform="translate(50, 30)">
-                  <path d="M40,30 C60,20 80,30 90,50 C100,70 90,90 70,100 C50,110 30,100 20,80 C10,60 20,40 40,30"
-                    fill="none" stroke="currentColor" strokeWidth="2" className="text-foreground/60" />
-                  <path d="M45,50 C55,45 70,50 75,60 C80,70 75,82 65,87 C55,92 42,87 37,77 C32,67 37,55 45,50"
-                    fill="none" stroke="currentColor" strokeWidth="1.5" className="text-foreground/40" />
-                  <ellipse cx="40" cy="30" rx="8" ry="5" fill="none" stroke="currentColor" strokeWidth="0.8" className="text-muted-foreground/40" />
-                  <ellipse cx="90" cy="50" rx="10" ry="6" fill="none" stroke="currentColor" strokeWidth="0.8" className="text-muted-foreground/40" />
-                  <ellipse cx="20" cy="80" rx="6" ry="8" fill="none" stroke="currentColor" strokeWidth="0.8" className="text-muted-foreground/40" />
-                </g>
-                {/* Cross-sections */}
-                <g transform="translate(50, 190)">
-                  <circle cx="30" cy="30" r="20" fill="none" stroke="currentColor" strokeWidth="1.2" className="text-foreground/50" />
-                  <ellipse cx="100" cy="30" rx="25" ry="15" fill="none" stroke="currentColor" strokeWidth="1.2" className="text-foreground/50" />
-                  <path d="M170,10 L175,22 L188,22 L178,30 L182,43 L170,36 L158,43 L162,30 L152,22 L165,22Z"
-                    fill="none" stroke="currentColor" strokeWidth="1.2" className="text-foreground/50" />
-                  <path d="M230,10 L230,50 C250,50 260,35 260,30 C260,25 250,10 230,10Z"
-                    fill="none" stroke="currentColor" strokeWidth="1.2" className="text-foreground/50" />
-                  <text x="130" y="72" textAnchor="middle" fontSize="9" fill="currentColor" className="text-muted-foreground">Geometric freedom through additive manufacturing</text>
-                </g>
-                {/* Design space dots */}
-                <g transform="translate(200, 30)" className="text-foreground/20">
-                  {[20,45,70,95,120].map(x => [20,45,70,95,120].map(y => (
-                    <circle key={`${x}-${y}`} cx={x} cy={y} r="2" fill="currentColor" />
-                  )))}
-                </g>
-                <g transform="translate(200, 30)">
-                  <circle cx="70" cy="70" r="6" fill="none" stroke="currentColor" strokeWidth="1.5" className="text-foreground/60" />
-                  <text x="82" y="68" fontSize="9" fill="currentColor" className="text-muted-foreground">?</text>
-                  <text x="70" y="150" textAnchor="middle" fontSize="9" fill="currentColor" className="text-muted-foreground">Vast design spaces</text>
-                </g>
-              </svg>
+              <img
+                src="stave4-manufacturing.jpg"
+                alt="3D printer manufacturing a complex geometric form — additive manufacturing enabling new design possibilities"
+                className="w-full h-full object-cover"
+              />
             </div>
           </div>
 
