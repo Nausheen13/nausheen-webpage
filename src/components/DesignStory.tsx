@@ -70,12 +70,12 @@ const DesignStory = () => {
           {/* STAVE III — When Geometry Became Science */}
           <div className="grid lg:grid-cols-2 border-t border-border">
             <div className="bg-muted/30 p-1.5 flex flex-col gap-1.5">
-              <div className="grid grid-cols-[2fr_3fr] gap-1.5 items-end">
-                <div className="flex flex-col">
+              <div className="flex flex-col gap-1.5">
+                <div>
                   <img src="science-1.jpg" alt="Chladni patterns" className="w-full h-auto" />
                   <p className="text-xs font-medium text-foreground/80 mt-0.5 leading-tight">Geometry and resonance<br /><span className="font-normal text-muted-foreground">Chladni, 1787 · Public domain</span></p>
                 </div>
-                <div className="flex flex-col">
+                <div>
                   <img src="science-2-new.jpg" alt="D'Arcy Thompson biological forms" className="w-full h-auto" />
                   <p className="text-xs font-medium text-foreground/80 mt-0.5 leading-tight">Geometry and biological form<br /><span className="font-normal text-muted-foreground">Thompson, 1917 · Public domain</span></p>
                 </div>
