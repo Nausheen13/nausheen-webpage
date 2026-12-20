@@ -19,12 +19,24 @@ const DesignStory = () => {
 
           {/* STAVE I — Nature's Design */}
           <div className="grid lg:grid-cols-2 border-t border-border">
-            <div className="bg-muted/30 flex items-center justify-center p-2">
-              <img
-                src="stave1-nature.png"
-                alt="Nautilus shell, branching bronchial tree, and lightweight avian bones — geometry in nature"
-                className="w-full object-contain"
-              />
+            <div className="bg-muted/30 p-3 sm:p-4 flex flex-col gap-1">
+              <div className="grid grid-cols-2 gap-1">
+                <div>
+                  <img src="nature-1.jpg" alt="Nautilus shell" className="w-full h-auto rounded-sm" />
+                  <p className="text-[0.6rem] text-muted-foreground mt-0.5 leading-tight">Nautilus shell</p>
+                  <p className="text-[0.5rem] text-muted-foreground/70 leading-tight">Chris 73 / Wikimedia Commons, 2004 · CC BY-SA 3.0</p>
+                </div>
+                <div>
+                  <img src="nature-2.jpg" alt="Branching bronchial tree" className="w-full h-auto rounded-sm" />
+                  <p className="text-[0.6rem] text-muted-foreground mt-0.5 leading-tight">Branching bronchial tree</p>
+                  <p className="text-[0.5rem] text-muted-foreground/70 leading-tight">D. H. Tompsett, 1954 · Science Museum Group · CC BY-NC-SA 4.0</p>
+                </div>
+              </div>
+              <div>
+                <img src="nature-3.jpg" alt="Lightweight avian bones" className="w-full h-auto rounded-sm" />
+                <p className="text-[0.6rem] text-muted-foreground mt-0.5 leading-tight">Lightweight avian bones</p>
+                <p className="text-[0.5rem] text-muted-foreground/70 leading-tight">Burton, Benson &amp; Field, 2023 · Fig. 4d–f (cropped) · CC BY 4.0</p>
+              </div>
             </div>
             <div className="flex flex-col justify-center p-6 sm:p-8 lg:p-10">
               <p className="text-[0.7rem] font-semibold tracking-[0.14em] uppercase text-muted-foreground mb-1">Stave I</p>
@@ -50,23 +62,54 @@ const DesignStory = () => {
                 Through centuries of craftsmanship and experimentation, people learned to manipulate geometry to achieve desired outcomes — often without understanding the underlying physics, but always guided by the conviction that getting the shape right was the key to getting the function right.
               </p>
             </div>
-            <div className="bg-muted/30 flex items-center justify-center p-2 order-1 lg:order-2">
-              <img
-                src="stave2-craft.png"
-                alt="Ancient vessel, animal-spouted pitcher, and Indian flute — the geometry of craft"
-                className="w-full object-contain"
-              />
+            <div className="bg-muted/30 p-3 sm:p-4 flex flex-col gap-1 order-1 lg:order-2">
+              <div className="grid grid-cols-2 gap-1">
+                <div>
+                  <img src="craft-1.jpg" alt="Ewer vessel" className="w-full h-auto rounded-sm" />
+                  <p className="text-[0.6rem] text-muted-foreground mt-0.5 leading-tight">The geometry of a vessel</p>
+                  <p className="text-[0.5rem] text-muted-foreground/70 leading-tight">Ewer, 9th–10th c. · The Met, Rogers Fund, 1940 · Public domain</p>
+                </div>
+                <div>
+                  <img src="craft-2.jpg" alt="Animal-spouted pitcher" className="w-full h-auto rounded-sm" />
+                  <p className="text-[0.6rem] text-muted-foreground mt-0.5 leading-tight">Shaping the outlet</p>
+                  <p className="text-[0.5rem] text-muted-foreground/70 leading-tight">Animal-Spouted Pitcher, 9th–10th c. · The Met · Public domain</p>
+                </div>
+              </div>
+              <div>
+                <img src="craft-3.jpg" alt="Indian flute" className="w-full h-auto rounded-sm" />
+                <p className="text-[0.6rem] text-muted-foreground mt-0.5 leading-tight">The geometry of sound</p>
+                <p className="text-[0.5rem] text-muted-foreground/70 leading-tight">Flute, India, late 19th c. · The Met, Crosby Brown Collection, 1889 · Public domain</p>
+              </div>
             </div>
           </div>
 
           {/* STAVE III — When Geometry Became Science */}
           <div className="grid lg:grid-cols-2 border-t border-border">
-            <div className="bg-muted/30 flex items-center justify-center p-2">
-              <img
-                src="stave3-science.png"
-                alt="Chladni patterns, D'Arcy Thompson's biological transformations, Taylor vortices and Dean vortices — geometry as science"
-                className="w-full object-contain"
-              />
+            <div className="bg-muted/30 p-3 sm:p-4 flex flex-col gap-1">
+              <div className="grid grid-cols-2 gap-1">
+                <div>
+                  <img src="science-1.jpg" alt="Chladni patterns" className="w-full h-auto rounded-sm" />
+                  <p className="text-[0.6rem] text-muted-foreground mt-0.5 leading-tight">Geometry and resonance</p>
+                  <p className="text-[0.5rem] text-muted-foreground/70 leading-tight">E. Chladni, 1787 · ETH Library Zurich · Public domain</p>
+                </div>
+                <div>
+                  <img src="science-2.jpg" alt="D'Arcy Thompson biological forms" className="w-full h-auto rounded-sm" />
+                  <p className="text-[0.6rem] text-muted-foreground mt-0.5 leading-tight">Geometry and biological form</p>
+                  <p className="text-[0.5rem] text-muted-foreground/70 leading-tight">D'Arcy Thompson, 1917 · On Growth and Form · Public domain</p>
+                </div>
+              </div>
+              <div className="grid grid-cols-2 gap-1">
+                <div>
+                  <img src="science-3.jpg" alt="Taylor vortices" className="w-full h-auto rounded-sm" />
+                  <p className="text-[0.6rem] text-muted-foreground mt-0.5 leading-tight">Geometry and fluid motion</p>
+                  <p className="text-[0.5rem] text-muted-foreground/70 leading-tight">Taylor (1923) · Photo: Jürgen Wagner (1992) · CC BY-SA 4.0</p>
+                </div>
+                <div>
+                  <img src="science-4.jpg" alt="Dean vortices simulation" className="w-full h-auto rounded-sm" />
+                  <p className="text-[0.6rem] text-muted-foreground mt-0.5 leading-tight">Curvature-driven secondary flow</p>
+                  <p className="text-[0.5rem] text-muted-foreground/70 leading-tight">Dean (1927–28) · Savage, Basha et al. (2024) · CC BY 4.0</p>
+                </div>
+              </div>
             </div>
             <div className="flex flex-col justify-center p-6 sm:p-8 lg:p-10">
               <p className="text-[0.7rem] font-semibold tracking-[0.14em] uppercase text-muted-foreground mb-1">Stave III</p>
