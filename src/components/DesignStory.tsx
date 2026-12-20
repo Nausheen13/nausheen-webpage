@@ -70,7 +70,7 @@ const DesignStory = () => {
           {/* STAVE III — When Geometry Became Science */}
           <div className="grid lg:grid-cols-2 border-t border-border">
             <div className="bg-muted/30 p-1.5 flex flex-col gap-1.5">
-              <div className="grid grid-cols-2 gap-1.5 max-w-[50%]">
+              <div className="grid grid-cols-2 gap-1.5">
                 <div>
                   <div className="aspect-[4/3] overflow-hidden">
                     <img src="science-1.jpg" alt="Chladni patterns" className="w-full h-full object-cover" />
