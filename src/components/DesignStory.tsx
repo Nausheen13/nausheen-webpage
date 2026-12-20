@@ -9,8 +9,8 @@ const DesignStory = () => {
 
           {/* STAVE I — Nature's Design */}
           <div className="grid lg:grid-cols-2 border-t border-border">
-            <div className="bg-muted/30 p-2 flex flex-col gap-2">
-              <div className="grid grid-cols-2 gap-2">
+            <div className="bg-muted/30 p-1.5 flex flex-col gap-1.5">
+              <div className="grid grid-cols-2 gap-1.5">
                 <div>
                   <img src="nature-1.jpg" alt="Nautilus shell" className="w-full h-auto" />
                   <p className="text-xs font-medium text-foreground/80 mt-0.5 leading-none">Nautilus shell <span className="font-normal text-muted-foreground">· Chris 73, 2004 · CC BY-SA 3.0</span></p>
@@ -25,13 +25,13 @@ const DesignStory = () => {
                 <p className="text-xs font-medium text-foreground/80 mt-0.5 leading-none">Lightweight avian bones <span className="font-normal text-muted-foreground">· Burton, Benson &amp; Field, 2023 · CC BY 4.0</span></p>
               </div>
             </div>
-            <div className="flex flex-col justify-center p-4 sm:p-6 lg:p-8">
+            <div className="flex flex-col justify-center p-3 sm:p-4 lg:p-6">
               <p className="text-[0.7rem] font-semibold tracking-[0.14em] uppercase text-muted-foreground mb-1">Stave I</p>
-              <h2 className="text-xl sm:text-2xl font-bold text-primary mb-2 leading-tight">Nature's Design</h2>
-              <p className="text-sm text-foreground leading-relaxed mb-2 max-w-[460px]">
+              <h2 className="text-xl sm:text-2xl font-bold text-primary mb-1 leading-tight">Nature's Design</h2>
+              <p className="text-sm text-foreground leading-snug mb-1.5 max-w-[460px]">
                 Long before humans began to design, evolution was already exploring geometry. The spiral of a nautilus shell accommodates growth while distributing mechanical stress. The branching architecture of lungs maximises the surface available for gas exchange within a finite volume. The hollow bones of birds balance structural strength with the lightness that flight demands.
               </p>
-              <p className="text-sm text-foreground leading-relaxed max-w-[460px]">
+              <p className="text-sm text-foreground leading-snug max-w-[460px]">
                 Across the living world, geometry is inseparable from function. Shape determines how materials bear load, how fluids move and how organisms survive.
               </p>
             </div>
@@ -39,18 +39,18 @@ const DesignStory = () => {
 
           {/* STAVE II — From Observation to Intuition */}
           <div className="grid lg:grid-cols-2 border-t border-border">
-            <div className="flex flex-col justify-center p-4 sm:p-6 lg:p-8 order-2 lg:order-1">
+            <div className="flex flex-col justify-center p-3 sm:p-4 lg:p-6 order-2 lg:order-1">
               <p className="text-[0.7rem] font-semibold tracking-[0.14em] uppercase text-muted-foreground mb-1">Stave II</p>
-              <h2 className="text-xl sm:text-2xl font-bold text-primary mb-2 leading-tight">From Observation to Intuition</h2>
-              <p className="text-sm text-foreground leading-relaxed mb-2 max-w-[460px]">
+              <h2 className="text-xl sm:text-2xl font-bold text-primary mb-1 leading-tight">From Observation to Intuition</h2>
+              <p className="text-sm text-foreground leading-snug mb-1.5 max-w-[460px]">
                 Humans recognised this relationship long before they could describe it mathematically. The curvature of a vessel changes how liquid pours. The bore of a flute determines its voice.
               </p>
-              <p className="text-sm text-foreground leading-relaxed max-w-[460px]">
+              <p className="text-sm text-foreground leading-snug max-w-[460px]">
                 Through centuries of craftsmanship and experimentation, people learned to manipulate geometry to achieve desired outcomes — often without understanding the underlying physics, but always guided by the conviction that getting the shape right was the key to getting the function right.
               </p>
             </div>
-            <div className="bg-muted/30 p-2 flex flex-col gap-2 order-1 lg:order-2">
-              <div className="grid grid-cols-2 gap-2">
+            <div className="bg-muted/30 p-1.5 flex flex-col gap-1.5 order-1 lg:order-2">
+              <div className="grid grid-cols-2 gap-1.5">
                 <div>
                   <img src="craft-1.jpg" alt="Ewer vessel" className="w-full h-auto" />
                   <p className="text-xs font-medium text-foreground/80 mt-0.5 leading-none">The geometry of a vessel <span className="font-normal text-muted-foreground">· Ewer, 9th–10th c. · The Met</span></p>
@@ -69,8 +69,8 @@ const DesignStory = () => {
 
           {/* STAVE III — When Geometry Became Science */}
           <div className="grid lg:grid-cols-2 border-t border-border">
-            <div className="bg-muted/30 p-2 flex flex-col gap-2">
-              <div className="grid grid-cols-2 gap-2">
+            <div className="bg-muted/30 p-1.5 flex flex-col gap-1.5">
+              <div className="grid grid-cols-2 gap-1.5">
                 <div>
                   <img src="science-1.jpg" alt="Chladni patterns" className="w-full h-auto" />
                   <p className="text-xs font-medium text-foreground/80 mt-0.5 leading-none">Geometry and resonance <span className="font-normal text-muted-foreground">· Chladni, 1787 · Public domain</span></p>
@@ -80,7 +80,7 @@ const DesignStory = () => {
                   <p className="text-xs font-medium text-foreground/80 mt-0.5 leading-none">Geometry and biological form <span className="font-normal text-muted-foreground">· Thompson, 1917 · Public domain</span></p>
                 </div>
               </div>
-              <div className="grid grid-cols-2 gap-2">
+              <div className="grid grid-cols-2 gap-1.5">
                 <div>
                   <img src="science-3.jpg" alt="Taylor vortices" className="w-full h-auto" />
                   <p className="text-xs font-medium text-foreground/80 mt-0.5 leading-none">Geometry and fluid motion <span className="font-normal text-muted-foreground">· Taylor, 1923 · CC BY-SA 4.0</span></p>
@@ -91,13 +91,13 @@ const DesignStory = () => {
                 </div>
               </div>
             </div>
-            <div className="flex flex-col justify-center p-4 sm:p-6 lg:p-8">
+            <div className="flex flex-col justify-center p-3 sm:p-4 lg:p-6">
               <p className="text-[0.7rem] font-semibold tracking-[0.14em] uppercase text-muted-foreground mb-1">Stave III</p>
-              <h2 className="text-xl sm:text-2xl font-bold text-primary mb-2 leading-tight">When Geometry Became Science</h2>
-              <p className="text-sm text-foreground leading-relaxed mb-2 max-w-[460px]">
+              <h2 className="text-xl sm:text-2xl font-bold text-primary mb-1 leading-tight">When Geometry Became Science</h2>
+              <p className="text-sm text-foreground leading-snug mb-1.5 max-w-[460px]">
                 When science began to ask why, geometry was at the centre of the answer. Chladni revealed how the shape of a vibrating plate governs its resonance patterns — making sound visible. D'Arcy Thompson (1917) argued that biological forms emerge through physical and mathematical principles acting on shape.
               </p>
-              <p className="text-sm text-foreground leading-relaxed mb-2 max-w-[460px]">
+              <p className="text-sm text-foreground leading-snug mb-1.5 max-w-[460px]">
                 In fluid mechanics, Taylor (1923) demonstrated how geometry, rotation and fluid properties govern the emergence of vortices. Dean (1927, 1928) showed that introducing curvature into a pipe fundamentally reorganises its internal flow — generating secondary circulation without any moving parts.
               </p>
               <p className="text-sm font-medium italic text-primary pl-4 border-l-[3px] border-border leading-snug max-w-[460px]">
@@ -108,38 +108,38 @@ const DesignStory = () => {
 
           {/* STAVE IV — A New Era of Geometric Freedom */}
           <div className="grid lg:grid-cols-2 border-t border-border">
-            <div className="flex flex-col justify-center p-4 sm:p-6 lg:p-8 order-2 lg:order-1">
+            <div className="flex flex-col justify-center p-3 sm:p-4 lg:p-6 order-2 lg:order-1">
               <p className="text-[0.7rem] font-semibold tracking-[0.14em] uppercase text-muted-foreground mb-1">Stave IV</p>
-              <h2 className="text-xl sm:text-2xl font-bold text-primary mb-2 leading-tight">A New Era of Geometric Freedom</h2>
-              <p className="text-sm text-foreground leading-relaxed mb-2 max-w-[460px]">
+              <h2 className="text-xl sm:text-2xl font-bold text-primary mb-1 leading-tight">A New Era of Geometric Freedom</h2>
+              <p className="text-sm text-foreground leading-snug mb-1.5 max-w-[460px]">
                 Advances in additive manufacturing and computational modelling have opened unprecedented possibilities for engineering design. We can now create intricate reactor geometries — complex coil paths, varying cross-sections, internal features — that were previously impossible to manufacture.
               </p>
-              <p className="text-sm text-foreground leading-relaxed max-w-[460px]">
+              <p className="text-sm text-foreground leading-snug max-w-[460px]">
                 Yet the ability to manufacture a geometry does not mean we know which geometry to manufacture. The design spaces are vast, the underlying physics is complex, and evaluating every conceivable configuration is computationally prohibitive.
               </p>
             </div>
-            <div className="bg-muted/30 flex items-center justify-center p-2 order-1 lg:order-2">
+            <div className="bg-muted/30 flex items-center justify-center p-0 order-1 lg:order-2 overflow-hidden">
               <img
                 src="stave4-manufacturing.jpg"
                 alt="3D printer manufacturing a complex geometric form — additive manufacturing enabling new design possibilities"
-                className="w-full h-full object-cover"
+                className="w-full h-full object-cover max-h-[400px]"
               />
             </div>
           </div>
 
           {/* STAVE V — From Geometric Freedom to Design Intelligence */}
           <div className="grid lg:grid-cols-2 border-t border-border">
-            <div className="bg-muted/30 flex items-center justify-center p-2">
+            <div className="bg-muted/30 flex items-center justify-center p-1.5">
               <img
                 src="stave5-research.png"
                 alt="Composite of research outputs: geometry-conditioned surrogates, Bayesian optimisation landscapes, variational autoencoders for shape representation, and generative design of reactor cross-sections"
                 className="w-full object-contain"
               />
             </div>
-            <div className="flex flex-col justify-center p-4 sm:p-6 lg:p-8">
+            <div className="flex flex-col justify-center p-3 sm:p-4 lg:p-6">
               <p className="text-[0.7rem] font-semibold tracking-[0.14em] uppercase text-muted-foreground mb-1">Stave V</p>
-              <h2 className="text-xl sm:text-2xl font-bold text-primary mb-2 leading-tight">From Geometric Freedom to Design Intelligence</h2>
-              <p className="text-sm text-foreground leading-relaxed mb-2 max-w-[460px]">
+              <h2 className="text-xl sm:text-2xl font-bold text-primary mb-1 leading-tight">From Geometric Freedom to Design Intelligence</h2>
+              <p className="text-sm text-foreground leading-snug mb-1.5 max-w-[460px]">
                 This is where Computational Design Intelligence begins. Our research brings together four interconnected themes to discover geometries that deliberately orchestrate physical processes.
               </p>
               <Link
@@ -156,11 +156,11 @@ const DesignStory = () => {
         </div>
 
         {/* Closing */}
-        <div className="text-center py-6">
+        <div className="text-center py-3">
           <p className="text-base sm:text-lg font-medium italic text-foreground max-w-xl mx-auto leading-snug">
             From understanding the physics of shape to discovering shapes that engineer physics.
           </p>
-          <p className="text-[0.75rem] font-semibold tracking-[0.12em] uppercase text-muted-foreground mt-3">
+          <p className="text-[0.75rem] font-semibold tracking-[0.12em] uppercase text-muted-foreground mt-2">
             Computational Design Intelligence
           </p>
         </div>
