@@ -71,17 +71,13 @@ const DesignStory = () => {
           <div className="grid lg:grid-cols-2 border-t border-border">
             <div className="bg-muted/30 p-1.5 flex flex-col gap-1.5">
               <div className="grid grid-cols-2 gap-1.5">
-                <div>
-                  <div className="aspect-[4/3] overflow-hidden">
-                    <img src="science-1.jpg" alt="Chladni patterns" className="w-full h-full object-cover" />
-                  </div>
+                <div className="flex flex-col">
+                  <img src="science-1.jpg" alt="Chladni patterns" className="w-full h-auto" />
                   <p className="text-xs font-medium text-foreground/80 mt-0.5 leading-tight">Geometry and resonance<br /><span className="font-normal text-muted-foreground">Chladni, 1787 · Public domain</span></p>
                 </div>
-                <div>
-                  <div className="aspect-[4/3] overflow-hidden">
-                    <img src="science-2-new.jpg" alt="D'Arcy Thompson biological forms" className="w-full h-full object-cover object-top" />
-                  </div>
-                  <p className="text-xs font-medium text-foreground/80 mt-0.5 leading-tight">Geometry and biological form<br /><span className="font-normal text-muted-foreground">Thompson, 1917 · Public domain</span></p>
+                <div className="flex flex-col">
+                  <img src="science-2-new.jpg" alt="D'Arcy Thompson biological forms" className="w-full h-auto" />
+                  <p className="text-xs font-medium text-foreground/80 mt-auto leading-tight">Geometry and biological form<br /><span className="font-normal text-muted-foreground">Thompson, 1917 · Public domain</span></p>
                 </div>
               </div>
             </div>
