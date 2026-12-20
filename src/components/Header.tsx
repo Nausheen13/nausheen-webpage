@@ -6,6 +6,7 @@ const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   const navigation = [
+    { name: 'Design Story', href: '/design-story' },
     { name: 'Research', href: '/research' },
     /*{ name: 'Key Publications', href: '/publications' },*/
     { name: 'People', href: '/people' },

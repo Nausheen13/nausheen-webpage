@@ -15,6 +15,7 @@ import NewsPage from "./pages/NewsPage";
 import OutreachPage from "./pages/OutreachPage";
 import ContactPage from "./pages/ContactPage";
 import JoinUsPage from "./pages/JoinUsPage";
+import DesignStoryPage from "./pages/DesignStoryPage";
 
 const queryClient = new QueryClient();
 
@@ -35,6 +36,7 @@ const App = () => (
           <Route path="/news" element={<NewsPage />} />
           <Route path="/outreach" element={<OutreachPage />} />
           <Route path="/join-us" element={<JoinUsPage />} />
+          <Route path="/design-story" element={<DesignStoryPage />} />
           <Route path="/contact" element={<ContactPage />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
