@@ -19,14 +19,14 @@ const DesignStory = () => {
 
           {/* STAVE I — Nature's Design */}
           <div className="grid lg:grid-cols-2 border-t border-border">
-            <div className="bg-muted/30 flex items-center justify-center p-4 sm:p-6">
+            <div className="bg-muted/30 flex items-center justify-center p-2">
               <img
                 src="stave1-nature.png"
                 alt="Nautilus shell, branching bronchial tree, and lightweight avian bones — geometry in nature"
-                className="w-full max-w-[560px] object-contain"
+                className="w-full object-contain"
               />
             </div>
-            <div className="flex flex-col justify-center p-8 sm:p-10 lg:p-12">
+            <div className="flex flex-col justify-center p-6 sm:p-8 lg:p-10">
               <p className="text-[0.7rem] font-semibold tracking-[0.14em] uppercase text-muted-foreground mb-1">Stave I</p>
               <h2 className="text-xl sm:text-2xl font-bold text-primary mb-4 leading-tight">Nature's Design</h2>
               <p className="text-sm text-foreground leading-relaxed mb-3 max-w-[460px]">
@@ -40,7 +40,7 @@ const DesignStory = () => {
 
           {/* STAVE II — From Observation to Intuition */}
           <div className="grid lg:grid-cols-2 border-t border-border">
-            <div className="flex flex-col justify-center p-8 sm:p-10 lg:p-12 order-2 lg:order-1">
+            <div className="flex flex-col justify-center p-6 sm:p-8 lg:p-10 order-2 lg:order-1">
               <p className="text-[0.7rem] font-semibold tracking-[0.14em] uppercase text-muted-foreground mb-1">Stave II</p>
               <h2 className="text-xl sm:text-2xl font-bold text-primary mb-4 leading-tight">From Observation to Intuition</h2>
               <p className="text-sm text-foreground leading-relaxed mb-3 max-w-[460px]">
@@ -50,25 +50,25 @@ const DesignStory = () => {
                 Through centuries of craftsmanship and experimentation, people learned to manipulate geometry to achieve desired outcomes — often without understanding the underlying physics, but always guided by the conviction that getting the shape right was the key to getting the function right.
               </p>
             </div>
-            <div className="bg-muted/30 flex items-center justify-center p-4 sm:p-6 order-1 lg:order-2">
+            <div className="bg-muted/30 flex items-center justify-center p-2 order-1 lg:order-2">
               <img
                 src="stave2-craft.png"
                 alt="Ancient vessel, animal-spouted pitcher, and Indian flute — the geometry of craft"
-                className="w-full max-w-[560px] object-contain"
+                className="w-full object-contain"
               />
             </div>
           </div>
 
           {/* STAVE III — When Geometry Became Science */}
           <div className="grid lg:grid-cols-2 border-t border-border">
-            <div className="bg-muted/30 flex items-center justify-center p-4 sm:p-6">
+            <div className="bg-muted/30 flex items-center justify-center p-2">
               <img
                 src="stave3-science.png"
                 alt="Chladni patterns, D'Arcy Thompson's biological transformations, Taylor vortices and Dean vortices — geometry as science"
-                className="w-full max-w-[560px] object-contain"
+                className="w-full object-contain"
               />
             </div>
-            <div className="flex flex-col justify-center p-8 sm:p-10 lg:p-12">
+            <div className="flex flex-col justify-center p-6 sm:p-8 lg:p-10">
               <p className="text-[0.7rem] font-semibold tracking-[0.14em] uppercase text-muted-foreground mb-1">Stave III</p>
               <h2 className="text-xl sm:text-2xl font-bold text-primary mb-4 leading-tight">When Geometry Became Science</h2>
               <p className="text-sm text-foreground leading-relaxed mb-3 max-w-[460px]">
@@ -85,7 +85,7 @@ const DesignStory = () => {
 
           {/* STAVE IV — A New Era of Geometric Freedom */}
           <div className="grid lg:grid-cols-2 border-t border-border">
-            <div className="flex flex-col justify-center p-8 sm:p-10 lg:p-12 order-2 lg:order-1">
+            <div className="flex flex-col justify-center p-6 sm:p-8 lg:p-10 order-2 lg:order-1">
               <p className="text-[0.7rem] font-semibold tracking-[0.14em] uppercase text-muted-foreground mb-1">Stave IV</p>
               <h2 className="text-xl sm:text-2xl font-bold text-primary mb-4 leading-tight">A New Era of Geometric Freedom</h2>
               <p className="text-sm text-foreground leading-relaxed mb-3 max-w-[460px]">
@@ -95,7 +95,7 @@ const DesignStory = () => {
                 Yet the ability to manufacture a geometry does not mean we know which geometry to manufacture. The design spaces are vast, the underlying physics is complex, and evaluating every conceivable configuration is computationally prohibitive.
               </p>
             </div>
-            <div className="bg-muted/30 flex items-center justify-center p-4 sm:p-6 order-1 lg:order-2">
+            <div className="bg-muted/30 flex items-center justify-center p-2 order-1 lg:order-2">
               <svg className="w-full max-w-[340px]" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
                 {/* Complex coiled reactor */}
                 <g transform="translate(50, 30)">
@@ -134,14 +134,14 @@ const DesignStory = () => {
 
           {/* STAVE V — From Geometric Freedom to Design Intelligence */}
           <div className="grid lg:grid-cols-2 border-t border-border">
-            <div className="bg-muted/30 flex items-center justify-center p-4 sm:p-6">
+            <div className="bg-muted/30 flex items-center justify-center p-2">
               <img
                 src="stave5-research.png"
                 alt="Composite of research outputs: geometry-conditioned surrogates, Bayesian optimisation landscapes, variational autoencoders for shape representation, and generative design of reactor cross-sections"
-                className="w-full max-w-[560px] object-contain"
+                className="w-full object-contain"
               />
             </div>
-            <div className="flex flex-col justify-center p-8 sm:p-10 lg:p-12">
+            <div className="flex flex-col justify-center p-6 sm:p-8 lg:p-10">
               <p className="text-[0.7rem] font-semibold tracking-[0.14em] uppercase text-muted-foreground mb-1">Stave V</p>
               <h2 className="text-xl sm:text-2xl font-bold text-primary mb-4 leading-tight">From Geometric Freedom to Design Intelligence</h2>
               <p className="text-sm text-foreground leading-relaxed mb-4 max-w-[460px]">
