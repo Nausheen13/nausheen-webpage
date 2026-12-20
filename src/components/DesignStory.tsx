@@ -23,19 +23,16 @@ const DesignStory = () => {
               <div className="grid grid-cols-2 gap-2">
                 <div>
                   <img src="nature-1.jpg" alt="Nautilus shell" className="w-full h-auto" />
-                  <p className="text-xs font-medium text-foreground/80 mt-1">Nautilus shell</p>
-                  <p className="text-[0.65rem] text-muted-foreground leading-tight">Chris 73 / Wikimedia Commons, 2004 · CC BY-SA 3.0</p>
+                  <p className="text-[0.65rem] font-medium text-foreground/80 mt-0.5 leading-none">Nautilus shell <span className="font-normal text-muted-foreground">· Chris 73, 2004 · CC BY-SA 3.0</span></p>
                 </div>
                 <div>
                   <img src="nature-2.jpg" alt="Branching bronchial tree" className="w-full h-auto" />
-                  <p className="text-xs font-medium text-foreground/80 mt-1">Branching bronchial tree</p>
-                  <p className="text-[0.65rem] text-muted-foreground leading-tight">D. H. Tompsett, 1954 · Science Museum Group · CC BY-NC-SA 4.0</p>
+                  <p className="text-[0.65rem] font-medium text-foreground/80 mt-0.5 leading-none">Branching bronchial tree <span className="font-normal text-muted-foreground">· Tompsett, 1954 · CC BY-NC-SA 4.0</span></p>
                 </div>
               </div>
               <div>
                 <img src="nature-3.jpg" alt="Lightweight avian bones" className="w-full h-auto" />
-                <p className="text-xs font-medium text-foreground/80 mt-1">Lightweight avian bones</p>
-                <p className="text-[0.65rem] text-muted-foreground leading-tight">Burton, Benson &amp; Field, 2023 · Fig. 4d–f (cropped) · CC BY 4.0</p>
+                <p className="text-[0.65rem] font-medium text-foreground/80 mt-0.5 leading-none">Lightweight avian bones <span className="font-normal text-muted-foreground">· Burton, Benson &amp; Field, 2023 · CC BY 4.0</span></p>
               </div>
             </div>
             <div className="flex flex-col justify-center p-6 sm:p-8 lg:p-10">
@@ -66,19 +63,16 @@ const DesignStory = () => {
               <div className="grid grid-cols-2 gap-2">
                 <div>
                   <img src="craft-1.jpg" alt="Ewer vessel" className="w-full h-auto" />
-                  <p className="text-xs font-medium text-foreground/80 mt-1">The geometry of a vessel</p>
-                  <p className="text-[0.65rem] text-muted-foreground leading-tight">Ewer, 9th–10th c. · The Met, Rogers Fund, 1940 · Public domain</p>
+                  <p className="text-[0.65rem] font-medium text-foreground/80 mt-0.5 leading-none">The geometry of a vessel <span className="font-normal text-muted-foreground">· Ewer, 9th–10th c. · The Met</span></p>
                 </div>
                 <div>
                   <img src="craft-2.jpg" alt="Animal-spouted pitcher" className="w-full h-auto" />
-                  <p className="text-xs font-medium text-foreground/80 mt-1">Shaping the outlet</p>
-                  <p className="text-[0.65rem] text-muted-foreground leading-tight">Animal-Spouted Pitcher, 9th–10th c. · The Met · Public domain</p>
+                  <p className="text-[0.65rem] font-medium text-foreground/80 mt-0.5 leading-none">Shaping the outlet <span className="font-normal text-muted-foreground">· Pitcher, 9th–10th c. · The Met</span></p>
                 </div>
               </div>
               <div>
                 <img src="craft-3.jpg" alt="Indian flute" className="w-full h-auto" />
-                <p className="text-xs font-medium text-foreground/80 mt-1">The geometry of sound</p>
-                <p className="text-[0.65rem] text-muted-foreground leading-tight">Flute, India, late 19th c. · The Met, Crosby Brown Collection, 1889 · Public domain</p>
+                <p className="text-[0.65rem] font-medium text-foreground/80 mt-0.5 leading-none">The geometry of sound <span className="font-normal text-muted-foreground">· Flute, India, 19th c. · The Met</span></p>
               </div>
             </div>
           </div>
@@ -89,25 +83,21 @@ const DesignStory = () => {
               <div className="grid grid-cols-2 gap-2">
                 <div>
                   <img src="science-1.jpg" alt="Chladni patterns" className="w-full h-auto" />
-                  <p className="text-xs font-medium text-foreground/80 mt-1">Geometry and resonance</p>
-                  <p className="text-[0.65rem] text-muted-foreground leading-tight">E. Chladni, 1787 · ETH Library Zurich · Public domain</p>
+                  <p className="text-[0.65rem] font-medium text-foreground/80 mt-0.5 leading-none">Geometry and resonance <span className="font-normal text-muted-foreground">· Chladni, 1787 · Public domain</span></p>
                 </div>
                 <div>
                   <img src="science-2.jpg" alt="D'Arcy Thompson biological forms" className="w-full h-auto" />
-                  <p className="text-xs font-medium text-foreground/80 mt-1">Geometry and biological form</p>
-                  <p className="text-[0.65rem] text-muted-foreground leading-tight">D'Arcy Thompson, 1917 · On Growth and Form · Public domain</p>
+                  <p className="text-[0.65rem] font-medium text-foreground/80 mt-0.5 leading-none">Geometry and biological form <span className="font-normal text-muted-foreground">· Thompson, 1917 · Public domain</span></p>
                 </div>
               </div>
               <div className="grid grid-cols-2 gap-2">
                 <div>
                   <img src="science-3.jpg" alt="Taylor vortices" className="w-full h-auto" />
-                  <p className="text-xs font-medium text-foreground/80 mt-1">Geometry and fluid motion</p>
-                  <p className="text-[0.65rem] text-muted-foreground leading-tight">Taylor (1923) · Photo: Jürgen Wagner (1992) · CC BY-SA 4.0</p>
+                  <p className="text-[0.65rem] font-medium text-foreground/80 mt-0.5 leading-none">Geometry and fluid motion <span className="font-normal text-muted-foreground">· Taylor, 1923 · CC BY-SA 4.0</span></p>
                 </div>
                 <div>
                   <img src="science-4.jpg" alt="Dean vortices simulation" className="w-full h-auto" />
-                  <p className="text-xs font-medium text-foreground/80 mt-1">Curvature-driven secondary flow</p>
-                  <p className="text-[0.65rem] text-muted-foreground leading-tight">Dean (1927–28) · Savage, Basha et al. (2024) · CC BY 4.0</p>
+                  <p className="text-[0.65rem] font-medium text-foreground/80 mt-0.5 leading-none">Curvature-driven secondary flow <span className="font-normal text-muted-foreground">· Dean, 1927 · CC BY 4.0</span></p>
                 </div>
               </div>
             </div>
