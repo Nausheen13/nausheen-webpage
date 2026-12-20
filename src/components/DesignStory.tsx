@@ -79,7 +79,7 @@ const DesignStory = () => {
                 </div>
                 <div>
                   <div className="aspect-[4/3] overflow-hidden">
-                    <img src="science-2-new.jpg" alt="D'Arcy Thompson biological forms" className="w-full h-full object-cover" />
+                    <img src="science-2-new.jpg" alt="D'Arcy Thompson biological forms" className="w-full h-full object-cover object-bottom" />
                   </div>
                   <p className="text-xs font-medium text-foreground/80 mt-0.5 leading-tight">Geometry and biological form<br /><span className="font-normal text-muted-foreground">Thompson, 1917 · Public domain</span></p>
                 </div>
