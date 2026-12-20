@@ -1,3 +1,5 @@
+import { Link } from 'react-router-dom';
+
 const DesignStory = () => {
   return (
     <section className="py-2 sm:py-3">
@@ -232,9 +234,15 @@ const DesignStory = () => {
             <div className="flex flex-col justify-center p-8 sm:p-10 lg:p-12">
               <p className="text-[0.7rem] font-semibold tracking-[0.14em] uppercase text-muted-foreground mb-1">Stave V</p>
               <h2 className="text-xl sm:text-2xl font-bold text-primary mb-4 leading-tight">From Geometric Freedom to Design Intelligence</h2>
-              <p className="text-sm text-foreground leading-relaxed max-w-[460px]">
+              <p className="text-sm text-foreground leading-relaxed mb-4 max-w-[460px]">
                 This is where Computational Design Intelligence begins. Our research brings together four interconnected themes to discover geometries that deliberately orchestrate physical processes.
               </p>
+              <Link
+                to="/research"
+                className="inline-flex items-center text-sm font-medium text-accent hover:underline transition-colors"
+              >
+                Explore our research themes →
+              </Link>
             </div>
           </div>
 
@@ -242,48 +250,8 @@ const DesignStory = () => {
           <div className="border-t border-border" />
         </div>
 
-        {/* Four Themes */}
-        <div className="py-12 sm:py-16 max-w-3xl mx-auto">
-          <p className="text-[0.7rem] font-semibold tracking-[0.14em] uppercase text-muted-foreground mb-1 text-center">Our Research</p>
-          <h2 className="text-xl sm:text-2xl font-bold text-primary mb-3 text-center leading-tight">Four Themes</h2>
-          <p className="text-sm text-muted-foreground text-center max-w-xl mx-auto mb-8 leading-relaxed">
-            From controlling turbulent mixing within a reactor to influencing the formation of nanoparticles, we seek to establish geometry as a powerful means of engineering physical behaviour.
-          </p>
-
-          <div className="grid sm:grid-cols-2 gap-4">
-            {[
-              {
-                num: "I",
-                title: "Geometry-Aware Scientific Machine Learning",
-                desc: "Learning how geometry influences complex physical behaviour — building surrogate models that generalise predictions across geometric variation."
-              },
-              {
-                num: "II",
-                title: "Design Space Exploration and Optimisation",
-                desc: "Discovering high-performing designs within vast geometric landscapes using probabilistic methods and multi-fidelity modelling."
-              },
-              {
-                num: "III",
-                title: "Generative and Inverse Design",
-                desc: "Creating geometries beyond conventional parameterisations and human intuition through learned geometric representations."
-              },
-              {
-                num: "IV",
-                title: "Multiscale and Multiphysics Modelling",
-                desc: "Understanding how geometry shapes physical and physicochemical processes across scales, from reactor-scale flow to nanoscale product attributes."
-              }
-            ].map((theme) => (
-              <div key={theme.num} className="bg-card rounded-lg border border-border p-5 hover:border-muted-foreground/30 transition-colors">
-                <div className="text-2xl font-bold text-border leading-none mb-2">{theme.num}</div>
-                <h3 className="text-sm font-semibold text-primary mb-2 leading-snug">{theme.title}</h3>
-                <p className="text-xs text-muted-foreground leading-relaxed">{theme.desc}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-
         {/* Closing */}
-        <div className="text-center pb-12">
+        <div className="text-center py-12">
           <p className="text-base sm:text-lg font-medium italic text-foreground max-w-xl mx-auto leading-snug">
             From understanding the physics of shape to discovering shapes that engineer physics.
           </p>
