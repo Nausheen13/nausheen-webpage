@@ -48,11 +48,15 @@ const DesignStory = () => {
             <div className="bg-muted/30 p-1.5 flex flex-col gap-1.5 order-1 lg:order-2">
               <div className="grid grid-cols-2 gap-1.5">
                 <div>
-                  <img src="craft-1.jpg" alt="Ewer vessel" className="w-full h-auto" />
+                  <div className="aspect-[4/3] overflow-hidden">
+                    <img src="craft-1.jpg" alt="Ewer vessel" className="w-full h-full object-cover" />
+                  </div>
                   <p className="text-xs font-medium text-foreground/80 mt-0.5 leading-tight">The geometry of a vessel<br /><span className="font-normal text-muted-foreground">Ewer, 9th–10th c. · The Met</span></p>
                 </div>
                 <div>
-                  <img src="craft-3.jpg" alt="Indian flute" className="w-full h-auto" />
+                  <div className="aspect-[4/3] overflow-hidden">
+                    <img src="craft-3.jpg" alt="Indian flute" className="w-full h-full object-cover" />
+                  </div>
                   <p className="text-xs font-medium text-foreground/80 mt-0.5 leading-tight">The geometry of sound<br /><span className="font-normal text-muted-foreground">Flute, India, 19th c. · The Met</span></p>
                 </div>
               </div>
