@@ -12,11 +12,15 @@ const DesignStory = () => {
             <div className="bg-muted/30 p-1.5 flex flex-col gap-1.5">
               <div className="grid grid-cols-2 gap-1.5">
                 <div>
-                  <img src="nature-1.jpg" alt="Nautilus shell" className="w-full h-auto" />
+                  <div className="aspect-[4/3] overflow-hidden">
+                    <img src="nature-1.jpg" alt="Nautilus shell" className="w-full h-full object-cover" />
+                  </div>
                   <p className="text-xs font-medium text-foreground/80 mt-0.5 leading-tight">Nautilus shell<br /><span className="font-normal text-muted-foreground">Chris 73, 2004 · CC BY-SA 3.0</span></p>
                 </div>
                 <div>
-                  <img src="nature-2.jpg" alt="Branching bronchial tree" className="w-full h-auto" />
+                  <div className="aspect-[4/3] overflow-hidden">
+                    <img src="nature-2.jpg" alt="Branching bronchial tree" className="w-full h-full object-cover" />
+                  </div>
                   <p className="text-xs font-medium text-foreground/80 mt-0.5 leading-tight">Branching bronchial tree<br /><span className="font-normal text-muted-foreground">Tompsett, 1954 · CC BY-NC-SA 4.0</span></p>
                 </div>
               </div>
