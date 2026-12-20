@@ -70,24 +70,18 @@ const DesignStory = () => {
           {/* STAVE III — When Geometry Became Science */}
           <div className="grid lg:grid-cols-2 border-t border-border">
             <div className="bg-muted/30 p-1.5 flex flex-col gap-1.5">
-              <div className="grid grid-cols-2 gap-1.5">
+              <div className="grid grid-cols-2 gap-1.5 max-w-[50%]">
                 <div>
-                  <img src="science-1.jpg" alt="Chladni patterns" className="w-full h-auto" />
+                  <div className="aspect-[4/3] overflow-hidden">
+                    <img src="science-1.jpg" alt="Chladni patterns" className="w-full h-full object-cover" />
+                  </div>
                   <p className="text-xs font-medium text-foreground/80 mt-0.5 leading-tight">Geometry and resonance<br /><span className="font-normal text-muted-foreground">Chladni, 1787 · Public domain</span></p>
                 </div>
                 <div>
-                  <img src="science-2.jpg" alt="D'Arcy Thompson biological forms" className="w-full h-auto" />
+                  <div className="aspect-[4/3] overflow-hidden">
+                    <img src="science-2-new.jpg" alt="D'Arcy Thompson biological forms" className="w-full h-full object-cover" />
+                  </div>
                   <p className="text-xs font-medium text-foreground/80 mt-0.5 leading-tight">Geometry and biological form<br /><span className="font-normal text-muted-foreground">Thompson, 1917 · Public domain</span></p>
-                </div>
-              </div>
-              <div className="grid grid-cols-2 gap-1.5">
-                <div>
-                  <img src="science-3.jpg" alt="Taylor vortices" className="w-full h-auto" />
-                  <p className="text-xs font-medium text-foreground/80 mt-0.5 leading-tight">Geometry and fluid motion<br /><span className="font-normal text-muted-foreground">Taylor, 1923 · CC BY-SA 4.0</span></p>
-                </div>
-                <div>
-                  <img src="science-4.jpg" alt="Dean vortices simulation" className="w-full h-auto" />
-                  <p className="text-xs font-medium text-foreground/80 mt-0.5 leading-tight">Curvature-driven secondary flow<br /><span className="font-normal text-muted-foreground">Dean, 1927 · CC BY 4.0</span></p>
                 </div>
               </div>
             </div>
