@@ -20,10 +20,6 @@ const DesignStory = () => {
                   <p className="text-xs font-medium text-foreground/80 mt-0.5 leading-none">Branching bronchial tree <span className="font-normal text-muted-foreground">· Tompsett, 1954 · CC BY-NC-SA 4.0</span></p>
                 </div>
               </div>
-              <div>
-                <img src="nature-3.jpg" alt="Lightweight avian bones" className="w-full h-auto" />
-                <p className="text-xs font-medium text-foreground/80 mt-0.5 leading-none">Lightweight avian bones <span className="font-normal text-muted-foreground">· Burton, Benson &amp; Field, 2023 · CC BY 4.0</span></p>
-              </div>
             </div>
             <div className="flex flex-col justify-center p-3 sm:p-4 lg:p-6">
               <p className="text-[0.7rem] font-semibold tracking-[0.14em] uppercase text-muted-foreground mb-1">Stave I</p>
@@ -56,13 +52,9 @@ const DesignStory = () => {
                   <p className="text-xs font-medium text-foreground/80 mt-0.5 leading-none">The geometry of a vessel <span className="font-normal text-muted-foreground">· Ewer, 9th–10th c. · The Met</span></p>
                 </div>
                 <div>
-                  <img src="craft-2.jpg" alt="Animal-spouted pitcher" className="w-full h-auto" />
-                  <p className="text-xs font-medium text-foreground/80 mt-0.5 leading-none">Shaping the outlet <span className="font-normal text-muted-foreground">· Pitcher, 9th–10th c. · The Met</span></p>
+                  <img src="craft-3.jpg" alt="Indian flute" className="w-full h-auto" />
+                  <p className="text-xs font-medium text-foreground/80 mt-0.5 leading-none">The geometry of sound <span className="font-normal text-muted-foreground">· Flute, India, 19th c. · The Met</span></p>
                 </div>
-              </div>
-              <div>
-                <img src="craft-3.jpg" alt="Indian flute" className="w-full h-auto" />
-                <p className="text-xs font-medium text-foreground/80 mt-0.5 leading-none">The geometry of sound <span className="font-normal text-muted-foreground">· Flute, India, 19th c. · The Met</span></p>
               </div>
             </div>
           </div>
@@ -122,7 +114,7 @@ const DesignStory = () => {
               <img
                 src="stave4-manufacturing.jpg"
                 alt="3D printer manufacturing a complex geometric form — additive manufacturing enabling new design possibilities"
-                className="w-full h-full object-cover max-h-[400px]"
+                className="w-full h-full object-cover max-h-[280px]"
               />
             </div>
           </div>
