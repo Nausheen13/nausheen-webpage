@@ -13,11 +13,11 @@ const DesignStory = () => {
               <div className="grid grid-cols-2 gap-1.5">
                 <div>
                   <img src="nature-1.jpg" alt="Nautilus shell" className="w-full h-auto" />
-                  <p className="text-xs font-medium text-foreground/80 mt-0.5 leading-none">Nautilus shell <span className="font-normal text-muted-foreground">· Chris 73, 2004 · CC BY-SA 3.0</span></p>
+                  <p className="text-xs font-medium text-foreground/80 mt-0.5 leading-tight">Nautilus shell<br /><span className="font-normal text-muted-foreground">Chris 73, 2004 · CC BY-SA 3.0</span></p>
                 </div>
                 <div>
                   <img src="nature-2.jpg" alt="Branching bronchial tree" className="w-full h-auto" />
-                  <p className="text-xs font-medium text-foreground/80 mt-0.5 leading-none">Branching bronchial tree <span className="font-normal text-muted-foreground">· Tompsett, 1954 · CC BY-NC-SA 4.0</span></p>
+                  <p className="text-xs font-medium text-foreground/80 mt-0.5 leading-tight">Branching bronchial tree<br /><span className="font-normal text-muted-foreground">Tompsett, 1954 · CC BY-NC-SA 4.0</span></p>
                 </div>
               </div>
             </div>
@@ -49,11 +49,11 @@ const DesignStory = () => {
               <div className="grid grid-cols-2 gap-1.5">
                 <div>
                   <img src="craft-1.jpg" alt="Ewer vessel" className="w-full h-auto" />
-                  <p className="text-xs font-medium text-foreground/80 mt-0.5 leading-none">The geometry of a vessel <span className="font-normal text-muted-foreground">· Ewer, 9th–10th c. · The Met</span></p>
+                  <p className="text-xs font-medium text-foreground/80 mt-0.5 leading-tight">The geometry of a vessel<br /><span className="font-normal text-muted-foreground">Ewer, 9th–10th c. · The Met</span></p>
                 </div>
                 <div>
                   <img src="craft-3.jpg" alt="Indian flute" className="w-full h-auto" />
-                  <p className="text-xs font-medium text-foreground/80 mt-0.5 leading-none">The geometry of sound <span className="font-normal text-muted-foreground">· Flute, India, 19th c. · The Met</span></p>
+                  <p className="text-xs font-medium text-foreground/80 mt-0.5 leading-tight">The geometry of sound<br /><span className="font-normal text-muted-foreground">Flute, India, 19th c. · The Met</span></p>
                 </div>
               </div>
             </div>
@@ -65,21 +65,21 @@ const DesignStory = () => {
               <div className="grid grid-cols-2 gap-1.5">
                 <div>
                   <img src="science-1.jpg" alt="Chladni patterns" className="w-full h-auto" />
-                  <p className="text-xs font-medium text-foreground/80 mt-0.5 leading-none">Geometry and resonance <span className="font-normal text-muted-foreground">· Chladni, 1787 · Public domain</span></p>
+                  <p className="text-xs font-medium text-foreground/80 mt-0.5 leading-tight">Geometry and resonance<br /><span className="font-normal text-muted-foreground">Chladni, 1787 · Public domain</span></p>
                 </div>
                 <div>
                   <img src="science-2.jpg" alt="D'Arcy Thompson biological forms" className="w-full h-auto" />
-                  <p className="text-xs font-medium text-foreground/80 mt-0.5 leading-none">Geometry and biological form <span className="font-normal text-muted-foreground">· Thompson, 1917 · Public domain</span></p>
+                  <p className="text-xs font-medium text-foreground/80 mt-0.5 leading-tight">Geometry and biological form<br /><span className="font-normal text-muted-foreground">Thompson, 1917 · Public domain</span></p>
                 </div>
               </div>
               <div className="grid grid-cols-2 gap-1.5">
                 <div>
                   <img src="science-3.jpg" alt="Taylor vortices" className="w-full h-auto" />
-                  <p className="text-xs font-medium text-foreground/80 mt-0.5 leading-none">Geometry and fluid motion <span className="font-normal text-muted-foreground">· Taylor, 1923 · CC BY-SA 4.0</span></p>
+                  <p className="text-xs font-medium text-foreground/80 mt-0.5 leading-tight">Geometry and fluid motion<br /><span className="font-normal text-muted-foreground">Taylor, 1923 · CC BY-SA 4.0</span></p>
                 </div>
                 <div>
                   <img src="science-4.jpg" alt="Dean vortices simulation" className="w-full h-auto" />
-                  <p className="text-xs font-medium text-foreground/80 mt-0.5 leading-none">Curvature-driven secondary flow <span className="font-normal text-muted-foreground">· Dean, 1927 · CC BY 4.0</span></p>
+                  <p className="text-xs font-medium text-foreground/80 mt-0.5 leading-tight">Curvature-driven secondary flow<br /><span className="font-normal text-muted-foreground">Dean, 1927 · CC BY 4.0</span></p>
                 </div>
               </div>
             </div>
