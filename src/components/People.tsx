@@ -31,6 +31,15 @@ const People = () => {
       status: "current" as const
     },
     {
+      name: "Timur Filyk",
+      role: "Intern",
+      affiliation: "Integrated Masters in Physics, University of Manchester",
+      project: "Categorical Bayesian Optimisation for Dynamic Boundaries",
+      startDate: "2026",
+      image: "",
+      status: "current" as const
+    },
+    {
       name: "This could be you!",
       role: "Postdoctoral Researcher",
       affiliation: "",
