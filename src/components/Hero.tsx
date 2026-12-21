@@ -28,8 +28,8 @@ const Hero = () => {
               Computational Design Intelligence
             </p>
 
-            <div className="mt-4 space-y-2">
-              <p className="text-sm text-foreground leading-relaxed">
+            <div className="mt-4 prose prose-sm max-w-none space-y-2">
+              <p>
                 I am a Lecturer (Assistant Professor) in Chemical Engineering at{' '}
                 <a
                   href="https://www.manchester.ac.uk/"
@@ -41,7 +41,7 @@ const Hero = () => {
                 </a>, specialising in Digital Manufacturing and AI. I am building a research group focused on machine learning for engineering systems, combining computational fluid dynamics, optimisation, and advanced manufacturing to accelerate the design of next-generation chemical technologies.
               </p>
 
-              <p className="text-sm text-foreground leading-relaxed">
+              <p>
                 Previously, I was a Research Associate in the Department of Chemical Engineering at{' '}
                 <a
                   href="https://www.imperial.ac.uk/"
@@ -54,7 +54,7 @@ const Hero = () => {
               </p>
             </div>
 
-            <p className="mt-3 text-sm text-foreground">
+            <p className="mt-3 prose prose-sm">
               Why Computational Design Intelligence? —{' '}
               <Link to="/design-story" className="text-accent hover:underline">
                 Explore the story of geometry, physics and design.
@@ -97,11 +97,11 @@ const Hero = () => {
 
         {/* Join Us Callout */}
         <div className="mt-2 bg-muted/60 border border-border rounded-xl p-4 max-w-1xl">
-          <p className="text-sm font-semibold text-primary leading-snug">
+          <p className="text-base font-semibold text-primary leading-snug">
             Interested in joining the group?
           </p>
 
-          <p className="mt-1 text-sm text-foreground">
+          <p className="mt-1 text-base text-foreground">
             We are always looking for motivated researchers to work on machine learning and fluids.
           </p>
 
