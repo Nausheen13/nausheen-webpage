@@ -54,6 +54,13 @@ const Hero = () => {
               </p>
             </div>
 
+            <p className="mt-3 text-sm text-muted-foreground">
+              Why Computational Design Intelligence? —{' '}
+              <Link to="/design-story" className="text-accent hover:underline">
+                Explore the story of geometry, physics and design.
+              </Link>
+            </p>
+
             {/* Quick Links */}
             <div className="mt-6">
               <div className="flex flex-wrap gap-4">
