@@ -36,7 +36,7 @@ const People = () => {
       affiliation: "Integrated Masters in Physics, University of Manchester",
       project: "Categorical Bayesian Optimisation for Dynamic Boundaries",
       startDate: "2026",
-      image: "",
+      image: "timur.jpg",
       status: "current" as const
     },
     {
