@@ -4,7 +4,7 @@ const Research = () => {
       title: "Geometry-Aware Scientific Machine Learning",
       description: [
         "Predicting complex physical phenomena across different geometries remains a fundamental challenge in computational engineering. Conventional numerical simulations are computationally expensive, while existing machine learning models often struggle to generalise beyond the geometries and physical regimes encountered during training.",
-        "We develop scientific machine learning methods that capture high-dimensional relationships between geometry and physical behaviour. Our research focuses on geometry-aware learning, probabilistic surrogate modelling, transferable physical representations and uncertainty quantification, enabling reliable predictions across unexplored design spaces."
+        "We develop scientific machine learning methods that capture high-dimensional relationships between geometry and physical behaviour. Our research focuses on geometry-aware learning, probabilistic surrogate modelling, transferable physical representations and uncertainty quantification. By learning these relationships, we enable not only reliable predictions across unexplored design spaces but also inverse optimisation, identifying geometries that give rise to desired physical behaviour."
       ],
       models: ["Variational autoencoders", "Diffusion models", "Graph neural networks", "Fourier neural operators"],
       image: "GNN.png",
